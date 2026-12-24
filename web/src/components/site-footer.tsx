@@ -22,6 +22,7 @@ export async function SiteFooter() {
           <Link href="/about">{t("footer.about")}</Link>
           <Link href="/about#listings">{t("footer.remove")}</Link>
           <Link href="/about#terms">{t("footer.terms")}</Link>
+          <a href="https://hirenza.net/en" target="_blank" rel="noopener">Jobs in Egypt on Hirenza</a>
         </div>
       </div>
     </footer>
